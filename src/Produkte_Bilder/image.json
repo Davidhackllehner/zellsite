@@ -1,0 +1,21 @@
+{
+    "Hühner": {
+      "media": ["Hühner_1.jpg", "Hühner_2.jpg", "Hühner_3.jpg", "Hühner_4.jpg", "Hühner_5.jpg", "Hühner_6.jpg", "Hühner_7.jpg", "Hühner_8.jpg"]
+    },
+    "Kümmel": {
+      "media": ["Kümmel_1.jpg", "Kümmel_7.jpg", "Kümmel_8.jpg", "Kümmel_4.jpg", "Kümmel_5.jpg", "Kümmel_2.jpg", "Kümmel_3.jpg"]
+    },
+    "Hof": {
+      "media": ["Hof_1.JPG", "Hof_2.JPG", "Hof_3.JPG", "Hof_4.JPG", "Hof_5.JPG", "Hof_6.JPG", "Hof_7.JPG", "Hof_8.JPG", "Hof_9.MP4", "Hof_10.MP4"]
+    },
+    "Popcorn-Mais": {
+      "media": ["Mais_1.jpg", "Mais_11.jpg", "Mais_10.jpg", "Mais_12.jpg", "Mais_5.jpg", "Mais_6.jpg", "Mais_2.jpg", "Mais_3.jpg", "Mais_4.jpg", "Mais_7.jpg"]
+    },
+    "Mohn": {
+      "media": ["Mohn_7.jpg", "Mohn_2.jpg", "Mohn_6.jpg", "Mohn_7.jpg", "Mohn_5.jpg", "Mohn_3.jpg", "Mohn_4.jpg", "Mohn_8.jpg", "Mohn_9.jpg", "Mohn_11.jpg", "Mohn_10.jpg", "Mohn_12.jpg", "Mohn_13.jpg"]
+    },
+    "Nudeln": {
+      "media": ["Nudel_100.jpg", "Nudel_1.mp4", "Nudel_2.mp4", "Nudel_3.mp4", "Nudel_4.mp4", "Nudel_5.mp4"]
+    }
+  }
+  

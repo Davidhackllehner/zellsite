@@ -1,0 +1,86 @@
+/* Responsives Design für kleinere Bildschirme */
+.impress-horizontal-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3.5% 2%; /* 35px / 1000px ≈ 3.5%, 20px / 1000px ≈ 2% */
+    width: 100%;
+    }
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: #f9f8f6;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 137.5%; /* 22px / 16px = 1.375 → 137.5% */
+    color: #333;
+}
+
+h1 {
+    font-size: 312.5%; /* 50px / 16px = 3.125 → 312.5% */
+    text-transform: uppercase;
+    color: #918b75;
+    letter-spacing: 0.1875%; /* 3px / 1600px ≈ 0.1875% */
+    margin-bottom: 3.125%; /* 50px / 1600px ≈ 3.125% */
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 0.9375%; /* 15px / 1600px ≈ 0.9375% */
+}
+
+table {
+    padding-left: 18%; /* 270px / 1500px = 18% */
+    width: 100%;
+    max-width: 100%;
+    margin: 0.625% auto; /* 10px / 1600px ≈ 0.625% */
+    border-collapse: separate;
+}
+
+th, td {
+    padding: 0.625%; /* 10px / 1600px = 0.625% */
+    text-align: left;
+    font-size: 125%; /* 20px / 16px = 1.25 → 125% */
+    border: none;
+    background: none;
+}
+
+th {
+    font-size: 218.75%; /* 35px / 16px = 2.1875 → 218.75% */
+}
+/* Responsives Design für kleinere Bildschirme */
+/* Responsives Design für kleinere Bildschirme */
+@media (max-width: 768px) {
+    thead {
+        display: none;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        display: block;
+    }
+
+    tbody tr {
+        display: block;
+        margin-bottom: 30px;
+        padding: 0 16px;
+    }
+
+    td {
+        display: block;
+        text-align: left; /* Text bleibt linksbündig */
+        font-size: 87.5%; /* Reduziert von 100% (16px) auf 87.5% (14px) */
+        padding: 12px 0;
+    }
+
+    td strong {
+        display: block;
+        text-align: left; /* Text bleibt linksbündig */
+        font-size: 100%; /* Reduziert von 110% (17.6px) auf 100% (16px) */
+        color: #555;
+        margin-bottom: 8px;
+    }
+    .fontdesign {
+        font-size: 100%;
+    
+    }
+}

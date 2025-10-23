@@ -1,0 +1,1523 @@
+/* App.css */
+
+/* General Body Reset and Font Style */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #ffffff;
+  color: #333;
+  line-height: 1.6;
+}
+html {
+  background-color: white;
+}
+ 
+
+.Hühnerbild {
+  width: 100%;
+  height: auto;
+  z-index: 1;
+}
+
+/* Horizontal Bar (Header) */
+.horizontal-bar {
+  
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(255, 255, 255);
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px;
+  z-index: 10;
+  
+  mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 90%, transparent 100%);
+}
+
+.logo {
+  cursor: pointer;
+  margin-right: auto;
+  width: 130px;
+}
+
+.button {
+  display: inline-block;
+  background-color: transparent;
+  color: #000000;
+  border: none;
+  font-size: 23px;
+  cursor: pointer;
+  padding: 10px;
+  margin: 0 10px;
+  font-family: "Tempus Sans ITC";
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  background-color: rgba(0, 0, 0, 0);
+  text-decoration: underline;
+  font-size: 25px;
+  color: rgba(1, 75, 17);
+}
+
+.login {
+  background-color: #ff0000;
+  border-radius: 12px;
+  color: rgb(255, 255, 255);
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.login:hover {
+  background-color: #be7200;
+}
+
+/* Main Image */
+.Luftbild {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+}
+
+/* New Horizontal Bar under the Image */
+.new-horizontal-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 20px;
+  width: 100%;
+}
+
+.new-horizontal-bar .button {
+  color: #ecf0f1;
+  font-size: 12px;
+  margin: 0 15px;
+}
+
+.new-horizontal-bar .button:hover {
+  background-color: #34495e;
+}
+
+.new-horizontal-bar2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0);
+  padding: 15px 20px;
+  width: 100%;
+  box-shadow: 0 -2px 6px rgba(235, 235, 235, 0.1);
+  height: 8cap;
+}
+
+/* Site Name */
+.siteName {
+  font-size: 3.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 4rem;
+  color: #000000;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.siteName2 {
+  font-size: 24px;
+  font-weight: bold;
+  color: rgba(1, 75, 17, 0.8);
+  text-align: center;
+  width: 100%;
+  opacity: 1;
+}
+
+/* Mobile Responsiveness */
+
+
+/* === ÜBER UNS === */
+.image-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 3%;
+  padding: 5%;
+}
+
+.image {
+  width: 500px;
+  height: auto;
+  opacity: 0;
+  transform: translateY(3%);
+  transition: opacity 1.5s ease-out, transform 1.5s ease-out;
+  border-radius: 5%;
+}
+
+.image.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.image-1 {
+  align-self: flex-start;
+  margin-left: 7%;
+}
+
+.image-2 {
+  align-self: flex-end;
+  margin-right: 7%;
+  margin-top: 70px;
+}
+
+.image-3 {
+  align-self: flex-start;
+  margin-left: 7%;
+}
+
+.Blumenwiese {
+  width: 100%;
+  height: 50%;
+  margin-bottom: 0;
+  padding-bottom: 0;
+  vertical-align: top;
+}
+
+/* === FRONT PAGE === */
+.frontpage-everything {
+  background-color: white;
+}
+
+/* === FRONT PAGE FEATURES === */
+.frontpage-feature-heading {
+  margin-top: 5%;
+  text-align: center;
+  margin-bottom: 5%;
+}
+
+.frontpage-feature-heading h2 {
+  font-size: 2.5vw;
+  /* statt 36px */
+  color: rgb(3, 3, 3);
+  font-weight: bold;
+}
+
+.frontpage-feature-heading p {
+  font-size: 1.25vw;
+  /* statt 18px */
+  color: #555;
+}
+
+.frontpage-feature-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 2%;
+  padding: 5% 2%;
+  gap: 20px;
+  padding: 60px 20px;
+}
+
+.frontpage-feature {
+  text-align: center;
+  flex: 1;
+  max-width: 25%;
+  /* ungefähr 300px bei 1200px Breite */
+}
+
+.frontpage-feature-image {
+  width: 100%;
+  border-radius: 1vw;
+  box-shadow: 0 0.3vw 0.7vw rgba(0, 0, 0, 0.1);
+  margin-bottom: 2%;
+}
+
+.frontpage-feature-text {
+  font-size: 1.1vw;
+  color: #555;
+  margin-bottom: 8%;
+}
+
+
+/* === FRONT PAGE INFO SECTION === */
+.frontpage-info-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5% 10%;
+  background-color: #fff !important;
+  box-shadow: 0px 0px 0px 2px rgba(163, 163, 163, 0.644);
+}
+
+.frontpage-info-text {
+  max-width: 45%;
+  font-size: 1.25vw;
+}
+
+.frontpage-info-image {
+  width: 45%;
+  border-radius: 1vw;
+  margin-bottom: 5%;
+}
+
+.frontpage-infosection-button {
+  margin-top: 2%;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  max-width: none;
+  background-color: rgba(1, 75, 17, 0.9);
+  color: white;
+  text-shadow: 0px 0px 4px rgb(255, 255, 255);
+
+  border: none;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: "Tempus Sans ITC", sans-serif;
+}
+
+.frontpage-infosection-button:hover {
+  background-color: rgba(1, 75, 17, 1);
+  transform: scale(1.05);
+  box-shadow: 0px 0px 10px rgb(0, 0, 0);
+}
+
+
+/* === FRONT PAGE MAP SECTION === */
+.frontpage-map-section {
+  margin-top: 8%;
+  padding: 5% 2%;
+  background-color: #ffffff;
+}
+
+.frontpage-map-heading {
+  text-align: center;
+  margin-bottom: 3%;
+}
+
+.frontpage-map-heading h2 {
+  font-size: 2.5vw;
+  color: rgba(1, 75, 17);
+  margin-bottom: 2%;
+  text-shadow: 0px 0px 2px rgb(131, 131, 131);
+}
+
+.frontpage-map-heading p {
+  font-size: 1.25vw;
+}
+
+.frontpage-map-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.frontpage-map-container {
+  width: 80%;
+  height: 30vw;
+  /* statt 400px */
+  border-radius: 1vw;
+  transition: transform 0.3s ease-in-out;
+}
+
+.frontpage-map-container:hover {
+  transform: scale(1.01);
+}
+
+.product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+
+.product-item.left .product-text {
+  order: 1;
+  text-align: left;
+}
+
+.product-item.left .product-image {
+  order: 2;
+}
+
+.product-item.right .product-text {
+  order: 2;
+  text-align: right;
+}
+
+.product-item.right .product-image {
+  order: 1;
+}
+
+.product-text {
+  width: 50%;
+  padding: 1rem;
+}
+
+.product-image {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* === FOOTER === */
+.footer {
+  position: relative;
+  width: 100%;
+  height: auto;
+  z-index: 0;
+}
+
+.footer-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  position: relative;
+  z-index: 0;
+}
+
+.footer-content {
+  position: absolute;
+  bottom: 120px;
+  
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  box-sizing: border-box;
+  gap: 0px;
+  z-index: 10;
+}
+
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0px;
+  /* vertikaler Abstand zwischen Button und Logo */
+}
+
+.footerButton {
+  background: none;
+  border: none;
+  color: rgb(231, 199, 56);
+  font-size: 38px;
+  font-family: 'Times New Roman', serif;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 0;
+  padding: 0;
+  transition: all 0.3s ease;
+  line-height: 1;
+  text-shadow: 0px 0px 6px rgb(100, 100, 100);
+}
+
+.footerButton:hover {
+  text-decoration: underline;
+  font-size: 36px;
+  color: rgb(190, 171, 0);
+}
+
+.footer-logo {
+  width: 280px;
+  /* kleinere, echte Fläche */
+  height: auto;
+  object-fit: contain;
+  cursor: pointer;
+  display: block;
+  background-color: transparent;
+}
+
+.footer-logo:hover {
+  filter: brightness(80%);
+}
+
+/* === ABOUT US PAGE === */
+.aboutus-page {
+  background-color: white;
+}
+
+.header-image-container {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+}
+
+.site-header-title {
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 80px;
+  text-shadow: 0px 0px 8px rgb(0, 0, 0);
+  font-family: "Times New Roman", serif;
+}
+
+.image-text-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.image-left {
+  flex-direction: row;
+}
+
+.image-right {
+  flex-direction: row-reverse;
+}
+
+.image-text {
+  width: 30%;
+  font-size: 18px;
+  line-height: 2;
+  font-family: "Arial", sans-serif;
+  text-align: justify;
+  margin-left: 3%;
+  margin-right: auto;
+}
+
+.image-right .image-text {
+  margin-left: auto;
+  margin-right: 3%;
+}
+
+.image-separator {
+  height: 2px;
+  background-color: green;
+  width: 86%;
+  margin: 30px auto;
+}
+
+
+.product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 20px;
+}
+
+.product-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #aaa;
+  padding-bottom: 20px;
+}
+
+
+.row-normal {
+  flex-direction: row;
+}
+
+.row-reverse {
+  flex-direction: row-reverse;
+}
+
+.product-text {
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+}
+
+.product-title {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.product-description {
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+
+.product-amount {
+  margin-top: 15px;
+  font-size: 1rem;
+}
+
+.product-price {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.product-links {
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+
+.detail-image {
+  width: 40%;
+}
+.backtoproducts {
+  background-color: transparent;
+  color: #000000;
+  border: none;
+  font-size: 23px;
+  display: flex;
+  justify-content: flex-start;
+  cursor: pointer;
+  padding: 10px;
+  margin: 0 10px;
+  font-family: "Tempus Sans ITC";
+  transition: all 0.3s ease;
+}
+.backtoproducts:hover {
+  background-color: rgba(0, 0, 0, 0);
+  text-decoration: underline;
+  font-size: 25px;
+  color: rgba(1, 75, 17);
+}
+.custom-dropdown {
+  background-color: transparent;
+  color: #000000;
+  border: none;
+  font-size: 23px;
+  font-family: "Tempus Sans ITC", sans-serif;
+  cursor: pointer;
+  padding: 10px;
+  margin: 0 10px;
+  transition: all 0.3s ease;
+  appearance: none; /* entfernt Standardpfeil bei vielen Browsern */
+  text-align: center;
+}
+
+
+.hamburger-menu {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+  
+}
+
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: 6%;
+  right: 10px;
+  background-color: white;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  z-index: 1001;  /* höher als das Bild */
+  padding: 10px;
+}
+
+
+.mobile-menu div {
+  padding: 10px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+.mobile-menu div:last-child {
+  border-bottom: none;
+}
+.menu-container {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Abstand zwischen Menü-Elementen */
+}
+
+
+
+
+.productsellers {
+  font-size: 40%;
+}
+/* Produktliste Container */
+.product-list {
+  padding: 2rem;
+  background-color: white;
+}
+
+
+
+
+/* Abwechselnde Ausrichtung (Desktop) */
+.row-normal {
+  flex-direction: row;
+}
+
+.row-reverse {
+  flex-direction: row-reverse;
+}
+
+/* Textbereich des Produkts */
+.product-text {
+  flex: 1;
+}
+
+.product-title {
+  font-size: 1.5rem;
+  margin: 0.5rem 0;
+}
+
+.product-description,
+.product-amount,
+.product-price {
+  margin: 0.3rem 0;
+}
+
+.product-links {
+  margin-top: 1rem;
+}
+
+/* Bildbereich des Produkts */
+.product-image img {
+  width: 60%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Fehlernachricht */
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+
+.productsellers {
+  padding: 2rem;
+  text-align: center;
+  background-color: white;
+}
+
+
+.seller-card {
+  background-color: #f8f8f8;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  min-width: 220px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: transform 0.2s ease;
+}
+
+.seller-card:hover {
+  transform: scale(1.05);
+}
+
+
+
+.gallery-wrapper {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+}
+
+.gallery-row {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+  background-color: white;
+}
+
+.gallery-item img {
+  max-width: 300px;
+  width: 100%;
+  height: auto;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.05);
+}
+
+.gallery-item p {
+  text-align: center;
+  margin-top: 8px;
+  background-color: white;
+  font-weight: bold;
+}
+
+.galery-everything {
+  background-color: white;
+}
+
+/* Detailseite Galerie */
+
+.gallery-detail-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+}
+
+.gallery-detail-item {
+  max-width: 300px;
+  width: 100%;
+  margin-top: 30px;
+}
+
+.gallery-detail-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.gallery-detail-item img:hover {
+  transform: scale(1.03);
+  cursor: pointer;
+}
+
+/* Videos in eigener Zeile, zentriert */
+.gallery-videos-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px 30px 40px 30px;
+}
+
+.gallery-video-item {
+  max-width: 500px;
+  width: 100%;
+  margin-top: 30px;
+}
+
+.gallery-video-item video {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.gallery-video-item video:hover {
+  transform: scale(1.03);
+  cursor: pointer;
+}
+
+
+.energie-container {
+  padding: 3rem;
+  max-width: 100%;
+  margin: auto;
+  font-family: 'Arial', sans-serif;
+  background-color: white;
+}
+
+.energie-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #2a2a2a;
+}
+
+.energie-section {
+  margin-bottom: 3rem;
+}
+
+.energie-heading {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.energie-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  color: #444;
+}
+.energie-title {
+  margin-right: 10%;
+}
+
+.energie-image {
+  width: 55%;
+  max-height: 55%;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+@media screen and (max-width: 768px) {
+  .product-item {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .product-image {
+    order: -1; /* Bild zuerst */
+    margin-bottom: 1rem;
+  }
+
+  .product-text {
+    order: 0;
+  }
+  .seller-card {
+    width: 90%;
+    font-size: 1rem;
+  }
+
+  .seller-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+  .energie-image {
+    width: 100%;
+    max-height: 100%;
+  }
+}
+/* ========================= */
+/* 📱 MOBILE RESPONSIVE FIX */
+/* ========================= */
+@media (max-width: 480px) {
+
+  /* Header / Navigation */
+  .horizontal-bar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    height: 7.5%;
+  }
+  .Luftbild {
+      width: 100%;
+  height: 27vh;           /* nimmt die volle Höhe des Viewports ein */
+  object-fit: cover;       /* füllt den Container, ohne das Bild zu verzerren */
+  display: block;
+  }
+  .siteName {
+    font-size: 40px;
+  }
+  
+  .button {
+    display: none;
+  }
+
+  .button,
+  .login {
+    font-size: 14px;
+    margin: 5px 0;
+    padding: 6px 12px;
+  }
+
+  .logo {
+    width: 90px;
+    margin-bottom: 10px;
+  }
+
+  /* Feature Section */
+  .frontpage-feature-list {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+  }
+
+  .frontpage-feature {
+    max-width: 90%;
+    margin-bottom: 30px;
+  }
+
+  .frontpage-feature-heading h2 {
+    font-size: 6vw;
+  }
+
+  .frontpage-feature-heading p {
+    font-size: 4.5vw;
+  }
+
+  .frontpage-feature-text {
+    font-size: 4vw;
+  }
+
+  /* Info Section */
+  .frontpage-info-section {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .frontpage-info-text,
+  .frontpage-info-image {
+    width: 100%;
+    max-width: 100%;
+    font-size: 4.5vw;
+  }
+
+  .frontpage-infosection-button {
+    font-size: 4vw;
+    max-width: 100%;
+    padding: 12px;
+    box-shadow: 0px 0px 6px black;
+  }
+
+  /* Map Section */
+  .frontpage-map-container {
+    width: 100%;
+    height: 60vw;
+  }
+
+  .frontpage-map-heading h2 {
+    font-size: 6vw;
+  }
+
+  .frontpage-map-heading p {
+    font-size: 4.5vw;
+  }
+
+  /* Product List */
+
+
+  .product-text,
+  .product-image {
+    width: 100%;
+    order: unset !important;
+  }
+
+  .product-text {
+    font-size: 4.5vw;
+  }
+
+  /* Footer */
+  .footer-content {
+    flex-direction: column;
+    bottom: 40px;
+    gap: 20px;
+  }
+
+  .footerButton {
+    font-size: 2px;
+  }
+
+  .footer-logo {
+    width: 120px;
+  }
+
+  /* About Us Text Images */
+  .image-text-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Zentriert Inhalte horizontal im Flex-Container */
+    text-align: center;
+  }
+
+  .image-text {
+    width: 90%;
+    margin: 0 auto;
+    font-size: 4.5vw;
+  }
+
+  .site-header-title {
+    font-size: 10vw;
+    top: 30%;
+  }
+
+  .image {
+    width: 100%;
+    max-width: 500px;
+    /* Optional: um das Bild nicht zu groß werden zu lassen */
+    display: block;
+    margin: 0 auto;
+    /* Zentriert das Bild */
+  }
+
+  /* Footer Anpassung für Mobile */
+  .footer-content {
+    flex-direction: column;
+    
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Neue Gruppen für mobile Buttons & Logos */
+  .footer-buttons-row,
+  .footer-logos-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  /* Buttons kleiner auf Mobil */
+  .footerButton {
+    font-size: 20px;
+  }
+
+  /* Logos kleiner auf Mobil */
+  .footer-logo {
+    width: 100px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;  /* Zentriert die Items horizontal */
+    align-items: center;      /* Zentriert sie vertikal (wenn nötig) */
+    flex-wrap: nowrap;
+    gap: 10px;
+    bottom: 20px;
+    text-align: center;
+    right:6%;
+    padding: 4% 0;
+  }
+
+  .footerButton,
+  .footer-logo {
+    width: auto;
+    height: auto;
+    font-size: 18px;
+    width: 120px;
+  }
+
+  .horizontal-bar,
+  .new-horizontal-bar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .logo {
+    width: 50px;
+  }
+
+  .button,
+
+  .button,
+  .login {
+    font-size: 14px;
+    margin-top: 5px;
+  }
+}
+
+.product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 20px;
+}
+
+.product-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #aaa;
+  padding-bottom: 20px;
+}
+
+
+.row-normal {
+  flex-direction: row;
+}
+
+.row-reverse {
+  flex-direction: row-reverse;
+}
+
+.product-text {
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+}
+
+.product-title {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.product-description {
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+
+.product-amount {
+  margin-top: 15px;
+  font-size: 1rem;
+}
+
+.product-price {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.product-links {
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+
+.detail-image {
+  width: 40%;
+}
+
+.backtoproducts {
+  background-color: transparent;
+  color: #000000;
+  border: none;
+  font-size: 23px;
+  display: flex;
+  justify-content: flex-start;
+  cursor: pointer;
+  padding: 10px;
+  margin: 0 10px;
+  font-family: "Tempus Sans ITC";
+  transition: all 0.3s ease;
+}
+
+.backtoproducts:hover {
+  background-color: rgba(0, 0, 0, 0);
+  text-decoration: underline;
+  font-size: 25px;
+  color: rgba(1, 75, 17);
+}
+
+.custom-dropdown {
+  background-color: transparent;
+  color: #000000;
+  border: none;
+  font-size: 23px;
+  font-family: "Tempus Sans ITC", sans-serif;
+  cursor: pointer;
+  padding: 10px;
+  margin: 0 10px;
+  transition: all 0.3s ease;
+  appearance: none;
+  /* entfernt Standardpfeil bei vielen Browsern */
+  text-align: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 10px;
+}
+
+.hamburger-menu {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+  
+}
+
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: 6%;
+  right: 10px;
+  background-color: white;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  z-index: 1001;  /* höher als das Bild */
+  padding: 10px;
+}
+
+
+.mobile-menu div {
+  padding: 10px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+.mobile-menu div:last-child {
+  border-bottom: none;
+}
+.menu-container {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Abstand zwischen Menü-Elementen */
+}
+
+
+/* Handyansicht */
+@media (max-width: 800px) {
+  .hamburger-menu {
+    display: block;
+    margin-left: auto;
+    color: black;
+  }
+  
+
+  .mobile-menu {
+    display: block;
+  }
+}
+
+
+.productsellers {
+  font-size: 40%;
+}
+
+/* Produktliste Container */
+.product-list {
+  padding: 2rem;
+  background-color: white;
+}
+
+
+
+
+/* Abwechselnde Ausrichtung (Desktop) */
+.row-normal {
+  flex-direction: row;
+}
+
+.row-reverse {
+  flex-direction: row-reverse;
+}
+
+/* Textbereich des Produkts */
+.product-text {
+  flex: 1;
+}
+
+.product-title {
+  font-size: 1.5rem;
+  margin: 0.5rem 0;
+}
+
+.product-description,
+.product-amount,
+.product-price {
+  margin: 0.3rem 0;
+}
+
+.product-links {
+  margin-top: 1rem;
+}
+
+/* Bildbereich des Produkts */
+.product-image img {
+  width: 60%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Fehlernachricht */
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+
+.productsellers {
+  padding: 2rem;
+  text-align: center;
+  background-color: white;
+}
+
+.seller-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center; /* alle Zeilen zentriert */
+}
+.header-logo {
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.back-button {
+  background: none;
+  border: none;
+  color: #000000;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 6px 12px;
+  font-family: "Tempus Sans ITC", sans-serif;
+  transition: transform 0.2s ease, font-size 0.2s ease;
+  display: flex;
+  align-items: center;
+}
+
+.back-button:hover {
+  transform: scale(1.2); /* leicht vergrößern */
+}
+
+.header-container {
+  display: flex;
+  align-items: center;       /* vertikal zentrieren */
+  justify-content: space-between; /* Logo links, Button rechts */
+  padding: 20px 40px;
+  background-color: #fff;    /* optional: weißer Hintergrund */
+  border-bottom: 1px solid #ccc; /* optionale Trennlinie */
+  position: relative;        /* für Dropdowns etc. */
+  z-index: 1000;
+}
+
+/* Responsive Anpassungen für Smartphones */
+@media (max-width: 800px) {
+  .header-container {
+    padding: 8px 12px;
+    gap: 8px;
+  }
+    .back-button {
+    font-size: 14px;
+    padding: 5px 10px;
+  }
+
+  .back-button:hover {
+    transform: scale(1.15); /* evtl. etwas mehr vergrößern */
+  }
+  .back-button {
+    font-size: 14px;
+    padding: 5px 10px;
+  }
+
+  .header-logo {
+    width: 50px !important;
+  }
+}
+.seller-card {
+  background-color: #f8f8f8;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  min-width: 220px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: transform 0.2s ease;
+}
+
+.seller-card:hover {
+  transform: scale(1.05);
+}
+
+@media screen and (max-width: 768px) {
+  .product-item {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .product-image {
+    order: -1;
+    /* Bild zuerst */
+    margin-bottom: 1rem;
+  }
+
+  .product-text {
+    order: 0;
+  }
+
+  .seller-card {
+    width: 90%;
+    font-size: 1rem;
+  }
+
+  .seller-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* ... rest of your existing CSS ... */
+
+/* Hamburger Menü - Modern und klar, position fixed für Top-Overlay */
+.hamburger-menu {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #004d00; /* dunkles Grün passend zum Design */
+  user-select: none;
+  z-index: 10001; /* muss größer sein als mobile-menu */
+  transition: color 0.3s ease;
+  padding: 10px 15px;
+  background: rgba(255, 255, 255, 0.85);
+  border: none;
+}
+.hamburger-menu:hover {
+  color: #006600;
+}
+
+@media (max-width: 800px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hamburger-menu {
+    display: block;
+    margin-left: auto;
+  }
+}
+
+/* Mobile Menu Dropdown */
+.mobile-menu {
+  display: block;
+  position: fixed;
+  top: 75px; /* unterhalb der fixed horizontal-bar */
+  right: 15px;
+  background-color: rgba(255, 255, 255, 0.97);
+  border: none;
+  box-shadow: none;
+  z-index: 10000;
+  padding: 0px 20px;
+  min-width: 160px;
+  user-select: none;
+  font-family: "Tempus Sans ITC", sans-serif;
+  font-size: 20px;
+  color: #004d00;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  animation: fadeInMenu 0.25s ease forwards;
+}
+
+/* Animation für Dropdown */
+@keyframes fadeInMenu {
+  from {
+    opacity: 0;
+    transform: translateY(-7px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Menü Links Stile */
+.mobile-menu div {
+  cursor: pointer;
+  padding: 0px 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border: none;
+  color: #004d00;
+  text-align: left;
+  font-weight: 600;
+  user-select: none;
+  box-shadow: none;
+}
+.mobile-menu div:hover {
+  background-color: #e2f0d9;
+  color: #003300;
+}
+
+/* Header Bild Container */
+.header-image-container {
+  position: relative;
+  z-index: 1; /* niedrig, damit Dropdown darüber liegt */
+}
+
+body.menu-open {
+  overflow: hidden;
+}
