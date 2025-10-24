@@ -129,23 +129,24 @@ const Frontpage = () => {
                 );
                 break;
               case 1:
-                content = (
-                  <>
-                    <iframe
-                      width="100%"
-                      height="50%"
-                      src="/Greisinger.mp4"
-                      title="Betriebsvideo"
-                      frameBorder="0"
-                      allow="stop ;accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                    ></iframe>
-                    <p className="frontpage-feature-text">
-                      Mit diesem Video erhalten Sie einen exklusiven Einblick in unseren Betrieb, und die Herstellung unserer Produkte.
-                    </p>
-                  </>
-                );
-                break;
+  content = (
+    <>
+      <iframe
+        width="100%"
+        height="50%"
+        src="https://www.youtube.com/embed/3wotLvgu7NA"
+        title="Betriebsvideo"
+        frameBorder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowFullScreen
+      ></iframe>
+      <p className="frontpage-feature-text">
+        Mit diesem Video erhalten Sie einen exklusiven Einblick in unseren Betrieb und die Herstellung unserer Produkte.
+      </p>
+    </>
+  );
+  break;
+
               case 2:
                 content = (
                   <>
@@ -216,5 +217,6 @@ const Frontpage = () => {
     </div>
   );
 };
+
 
 export default Frontpage;
